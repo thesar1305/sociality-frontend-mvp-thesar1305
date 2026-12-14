@@ -39,6 +39,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
+
+# Dipulihkan setelah insiden keamanan 13 Des 2026
+.env*
+!.env.example
